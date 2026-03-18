@@ -1,0 +1,617 @@
+mesh_id,disease_name,drugbank_id,drug_name
+D005923,"Glomerulosclerosis, Focal Segmental",DB00564,Carbamazepine
+D009503,Neutropenia,DB01072,Atazanavir
+D016115,"Albinism, Oculocutaneous",DB01759,Kojic acid
+D018476,Hypokinesia,DB00451,Levothyroxine
+C567059,UNKNOWN_DISEASE,DB00641,Simvastatin
+D010198,Pancytopenia,DB00481,Raloxifene
+D007898,"Leishmaniasis, Visceral",DB04173,Fructose
+C574275,UNKNOWN_DISEASE,DB00636,Clofibrate
+D001249,Asthma,DB00814,Meloxicam
+C535836,UNKNOWN_DISEASE,DB00091,Cyclosporine
+D020149,Manganese Poisoning,DB01656,Roflumilast
+D009325,Nausea,DB00851,Dacarbazine
+D001943,Breast Neoplasms,DB00300,Tenofovir disoproxil
+D006943,Hyperglycemia,DB00749,Etodolac
+D013612,"Tachycardia, Ectopic Atrial",DB01378,Magnesium cation
+D014517,Ureteral Obstruction,DB01164,Calcium chloride
+D001281,Atrial Fibrillation,DB01394,Colchicine
+C537758,UNKNOWN_DISEASE,DB01093,Dimethyl sulfoxide
+D010391,"Pemphigoid, Bullous",DB00515,Cisplatin
+D002538,Intracranial Arteriovenous Malformations,DB00727,Nitroglycerin
+D058489,"46, XX Disorders of Sex Development",DB04513,N-(6-Aminohexyl)-5-Chloro-1-Naphthalenesulfonamide
+D012770,"Shock, Cardiogenic",DB01235,Levodopa
+D009205,Myocarditis,DB00170,Menadione
+D018500,"Diabetes Insipidus, Nephrogenic",DB01174,Phenobarbital
+D009374,"Neoplasms, Experimental",DB01042,Melphalan
+C567064,UNKNOWN_DISEASE,DB00396,Progesterone
+D007805,Language Development Disorders,DB00763,Methimazole
+D006332,Cardiomegaly,DB00820,Tadalafil
+D007035,Hypothermia,DB00312,Pentobarbital
+D009389,"Neovascularization, Pathologic",DB00722,Lisinopril
+C535531,UNKNOWN_DISEASE,DB01370,Aluminium
+D009767,"Obesity, Morbid",DB00758,Clopidogrel
+D000037,Abruptio Placentae,DB01026,Ketoconazole
+D001002,Anuria,DB00421,Spironolactone
+D007634,Keratitis,DB00641,Simvastatin
+C535575,UNKNOWN_DISEASE,DB02365,"1,10-Phenanthroline"
+D010212,Papilloma,DB02712,Sorbinil
+D018281,Cholangiocarcinoma,DB00755,Tretinoin
+C566381,UNKNOWN_DISEASE,DB00388,Phenylephrine
+D000544,Alzheimer Disease,DB00934,Maprotiline
+D016535,Bronchial Hyperreactivity,DB01110,Miconazole
+D005334,Fever,DB04381,Crotonaldehyde
+D004830,"Epilepsy, Tonic-Clonic",DB00199,Erythromycin
+D009765,Obesity,DB00323,Tolcapone
+OMIM:613721,UNKNOWN_DISEASE,DB00252,Phenytoin
+D046628,Sphincter of Oddi Dysfunction,DB00040,Glucagon
+D012128,Respiratory Distress Syndrome,DB02210,"Hexane-1,6-Diol"
+D005922,"Glomerulonephritis, IGA",DB00910,Paricalcitol
+D001927,Brain Diseases,DB00503,Ritonavir
+D054559,Hyperphosphatemia,DB00122,Choline
+D001157,Arterial Occlusive Diseases,DB00158,Folic acid
+D012220,Rhinitis,DB04173,Fructose
+C535504,UNKNOWN_DISEASE,DB00495,Zidovudine
+D066126,Cardiotoxicity,DB01454,Midomafetamine
+D001254,Astrocytoma,DB04540,Cholesterol
+D016108,Epidermolysis Bullosa Dystrophica,DB00773,Etoposide
+D006527,Hepatolenticular Degeneration,DB01750,1-naphthaleneacetic acid
+D006332,Cardiomegaly,DB00305,Mitomycin
+D052496,"Lipodystrophy, Familial Partial",DB00197,Troglitazone
+D019964,Mood Disorders,DB00574,Fenfluramine
+C566899,UNKNOWN_DISEASE,DB00714,Apomorphine
+D008268,Macular Degeneration,DB01919,Pentanal
+D020258,Neurotoxicity Syndromes,DB01006,Letrozole
+D000647,Amnesia,DB00897,Triazolam
+D010300,Parkinson Disease,DB01202,Levetiracetam
+D012829,Silicosis,DB00177,Valsartan
+D006528,"Carcinoma, Hepatocellular",DB04817,Metamizole
+D012131,Respiratory Insufficiency,DB00313,Valproic acid
+D013927,Thrombosis,DB01173,Orphenadrine
+D008106,"Liver Cirrhosis, Experimental",DB00381,Amlodipine
+D058447,Eye Pain,DB00636,Clofibrate
+D001171,"Arthritis, Juvenile",DB03435,Uridine-5'-Diphosphate
+D001157,Arterial Occlusive Diseases,DB02424,Geldanamycin
+D001724,Birth Weight,DB01917,Putrescine
+D018754,Ventricular Dysfunction,DB00814,Meloxicam
+D006330,"Heart Defects, Congenital",DB00122,Choline
+D020261,Arsenic Poisoning,DB00590,Doxazosin
+D004443,Echinococcosis,DB01436,Alfacalcidol
+D016301,Alveolar Bone Loss,DB01169,Arsenic trioxide
+OMIM:168600,UNKNOWN_DISEASE,DB01213,Fomepizole
+OMIM:256600,UNKNOWN_DISEASE,DB04557,Arachidonic Acid
+D009393,Nephritis,DB04690,Camptothecin
+D006519,"Hepatitis, Alcoholic",DB00403,Ceruletide
+D007674,Kidney Diseases,DB00134,Methionine
+OMIM:606771,UNKNOWN_DISEASE,DB00999,Hydrochlorothiazide
+D003248,Constipation,DB01093,Dimethyl sulfoxide
+D055963,"Asthma, Aspirin-Induced",DB00970,Dactinomycin
+D009362,Neoplasm Metastasis,DB00323,Tolcapone
+D002779,Cholestasis,DB01026,Ketoconazole
+D010922,Placenta Diseases,DB01024,Mycophenolic acid
+D006501,Hepatic Encephalopathy,DB00844,Nalbuphine
+D001847,Bone Diseases,DB03138,Perchlorate
+D006967,Hypersensitivity,DB01428,Oxybenzone
+D016410,"Lymphoma, T-Cell, Cutaneous",DB00914,Phenformin
+D009101,Multiple Myeloma,DB04557,Arachidonic Acid
+D055501,Macrophage Activation Syndrome,DB01173,Orphenadrine
+D014424,Turner Syndrome,DB00929,Misoprostol
+D056486,Chemical and Drug Induced Liver Injury,DB01131,Proguanil
+D018879,Ventricular Premature Complexes,DB00503,Ritonavir
+D020642,Acatalasia,DB00549,Zafirlukast
+D060050,"Angina, Stable",DB00742,Mannitol
+D019969,Amphetamine-Related Disorders,DB00333,Methadone
+D007938,Leukemia,DB01200,Bromocriptine
+D003324,Coronary Artery Disease,DB01221,Ketamine
+D007752,"Obstetric Labor, Premature",DB00781,Polymyxin B
+D001002,Anuria,DB00367,Levonorgestrel
+D000230,Adenocarcinoma,DB01435,Antipyrine
+D019873,Schnitzler Syndrome,DB00331,Metformin
+D012751,Sezary Syndrome,DB01159,Halothane
+C563160,UNKNOWN_DISEASE,DB00685,Trovafloxacin
+D008305,Malignant Hyperthermia,DB00753,Isoflurane
+D004940,Esophageal Stenosis,DB00798,Gentamicin
+D006331,Heart Diseases,DB00206,Reserpine
+D009101,Multiple Myeloma,DB03435,Uridine-5'-Diphosphate
+D003865,"Depressive Disorder, Major",DB01039,Fenofibrate
+D015427,Reperfusion Injury,DB00929,Misoprostol
+D011656,Pulmonary Emphysema,DB00694,Daunorubicin
+D017436,Kallmann Syndrome,DB00564,Carbamazepine
+D007805,Language Development Disorders,DB00396,Progesterone
+D012221,"Rhinitis, Allergic, Perennial",DB00544,Fluorouracil
+D006528,"Carcinoma, Hepatocellular",DB01014,Balsalazide
+D006470,Hemorrhage,DB00489,Sotalol
+D006948,Hyperkinesis,DB00465,Ketorolac
+C537249,UNKNOWN_DISEASE,DB00515,Cisplatin
+D041781,"Jaundice, Obstructive",DB00394,Beclomethasone dipropionate
+D000405,Akinetic Mutism,DB00563,Methotrexate
+D019247,HIV Wasting Syndrome,DB00359,Sulfadiazine
+D003920,Diabetes Mellitus,DB03128,Acetylcholine
+D001932,Brain Neoplasms,DB00590,Doxazosin
+D005953,Glycogen Storage Disease Type I,DB02772,Sucrose
+D015459,"Leukemia-Lymphoma, Adult T-Cell",DB00457,Prazosin
+D017285,Polymyositis,DB00471,Montelukast
+D006258,Head and Neck Neoplasms,DB00855,Aminolevulinic acid
+D012804,Sick Sinus Syndrome,DB01204,Mitoxantrone
+D013964,Thyroid Neoplasms,DB02116,Olomoucine
+D054220,Malformations of Cortical Development,DB00201,Caffeine
+C535932,UNKNOWN_DISEASE,DB03575,Phencyclidine
+D064420,Drug-Related Side Effects and Adverse Reactions,DB01320,Fosphenytoin
+D000756,"Anemia, Sideroblastic",DB00170,Menadione
+D011014,Pneumonia,DB04077,UNKNOWN_DRUG
+D014648,Varicose Veins,DB00170,Menadione
+D003693,Delirium,DB00186,Lorazepam
+D009503,Neutropenia,DB00761,Potassium chloride
+D009102,Multiple Organ Failure,DB01954,Rolipram
+D017379,"Hypertrophy, Left Ventricular",DB01199,Tubocurarine
+D012507,Sarcoidosis,DB01248,Docetaxel
+D011658,Pulmonary Fibrosis,DB01536,Androstenedione
+D003329,Coronary Vasospasm,DB01592,Iron
+OMIM:613382,UNKNOWN_DISEASE,DB00624,Testosterone
+D000141,"Acidosis, Renal Tubular",DB00431,Lindane
+D013226,Status Epilepticus,DB00646,Nystatin
+D020258,Neurotoxicity Syndromes,DB00446,Chloramphenicol
+D006319,"Hearing Loss, Sensorineural",DB01073,Fludarabine
+D010300,Parkinson Disease,DB02342,2-Methoxyestradiol
+C537129,UNKNOWN_DISEASE,DB01174,Phenobarbital
+D001249,Asthma,DB00762,Irinotecan
+D000505,Alopecia,DB01933,7-Hydroxystaurosporine
+D002690,Chlamydia Infections,DB04115,Berberine
+C567760,UNKNOWN_DISEASE,DB00727,Nitroglycerin
+D064420,Drug-Related Side Effects and Adverse Reactions,DB00157,NADH
+D009364,"Neoplasm Recurrence, Local",DB01083,Orlistat
+C567703,UNKNOWN_DISEASE,DB00255,Diethylstilbestrol
+D010149,"Pain, Postoperative",DB00764,Mometasone
+D007566,"Jaundice, Chronic Idiopathic",DB00950,Fexofenadine
+C549759,UNKNOWN_DISEASE,DB04216,Quercetin
+D013001,Somatoform Disorders,DB00811,Ribavirin
+D001506,Beckwith-Wiedemann Syndrome,DB02709,Resveratrol
+D003919,Diabetes Insipidus,DB00672,Chlorpropamide
+D018883,Heat Stroke,DB01211,Clarithromycin
+D009503,Neutropenia,DB01094,Hesperetin
+C536657,UNKNOWN_DISEASE,DB02546,Vorinostat
+D003929,Diabetic Neuropathies,DB02056,Prostaglandin D2
+D000782,Aneuploidy,DB04331,Monastrol
+D000740,Anemia,DB01224,Quetiapine
+D003925,Diabetic Angiopathies,DB01917,Putrescine
+D038901,X-Linked Intellectual Disability,DB01919,Pentanal
+D011225,Pre-Eclampsia,DB00512,Vancomycin
+D010520,Aggressive Periodontitis,DB00783,Estradiol
+D053565,Hypercalciuria,DB00512,Vancomycin
+D001020,"Aortic Stenosis, Subvalvular",DB02315,Cyclic GMP
+D006130,Growth Disorders,DB00643,Mebendazole
+D051437,Renal Insufficiency,DB00394,Beclomethasone dipropionate
+C535536,UNKNOWN_DISEASE,DB00641,Simvastatin
+D003324,Coronary Artery Disease,DB00584,Enalapril
+D002761,Cholangitis,DB00391,Sulpiride
+D012174,Retinitis Pigmentosa,DB00755,Tretinoin
+D001919,Bradycardia,DB01420,Testosterone propionate
+D009410,Nerve Degeneration,DB01576,Dextroamphetamine
+C564678,UNKNOWN_DISEASE,DB00325,Nitroprusside
+D015470,"Leukemia, Myeloid, Acute",DB00118,Ademetionine
+D001008,Anxiety Disorders,DB00859,Penicillamine
+C564190,UNKNOWN_DISEASE,DB00255,Diethylstilbestrol
+D016870,Neisseriaceae Infections,DB01060,Amoxicillin
+D010146,Pain,DB01425,Alizapride
+D054058,Acute Coronary Syndrome,DB01042,Melphalan
+D006968,"Hypersensitivity, Delayed",DB00741,Hydrocortisone
+C536928,UNKNOWN_DISEASE,DB00435,Nitric Oxide
+D006934,Hypercalcemia,DB00227,Lovastatin
+D018149,Glucose Intolerance,DB00608,Chloroquine
+D018149,Glucose Intolerance,DB01092,Ouabain
+D003875,Drug Eruptions,DB00970,Dactinomycin
+C538280,UNKNOWN_DISEASE,DB00977,Ethinylestradiol
+D013610,Tachycardia,DB03796,Palmitic Acid
+D013276,Stomach Ulcer,DB00893,Iron Dextran
+D006968,"Hypersensitivity, Delayed",DB00709,Lamivudine
+D038901,X-Linked Intellectual Disability,DB00148,Creatine
+D019226,Oral Ulcer,DB01042,Melphalan
+D011125,Adenomatous Polyposis Coli,DB00201,Caffeine
+D017563,"Lung Diseases, Interstitial",DB00746,Deferoxamine
+D014511,Uremia,DB01236,Sevoflurane
+D017682,Myocardial Stunning,DB00612,Bisoprolol
+C538374,UNKNOWN_DISEASE,DB00279,Liothyronine
+D057772,Vascular System Injuries,DB00907,Cocaine
+OMIM:612628,UNKNOWN_DISEASE,DB00515,Cisplatin
+D009101,Multiple Myeloma,DB00458,Imipramine
+D018268,Adrenocortical Carcinoma,DB01418,Acenocoumarol
+C564234,UNKNOWN_DISEASE,DB00898,Ethanol
+D050177,Overweight,DB01118,Amiodarone
+D001851,"Bone Diseases, Metabolic",DB03696,Lanosterol
+D012798,Sialorrhea,DB00433,Prochlorperazine
+D006333,Heart Failure,DB00533,Rofecoxib
+D001254,Astrocytoma,DB00466,Picrotoxin
+C535334,UNKNOWN_DISEASE,DB01064,Isoprenaline
+D018262,"Adenocarcinoma, Clear Cell",DB00545,Pyridostigmine
+D001171,"Arthritis, Juvenile",DB00162,Vitamin A
+C535413,UNKNOWN_DISEASE,DB00126,Ascorbic acid
+D055752,Small Cell Lung Carcinoma,DB02116,Olomoucine
+D020258,Neurotoxicity Syndromes,DB01262,Decitabine
+D002292,"Carcinoma, Renal Cell",DB01137,Levofloxacin
+D020149,Manganese Poisoning,DB00335,Atenolol
+D016403,"Lymphoma, Large B-Cell, Diffuse",DB01030,Topotecan
+D054198,Precursor Cell Lymphoblastic Leukemia-Lymphoma,DB00734,Risperidone
+D012883,Skin Ulcer,DB02169,"9,10-Deepithio-9,10-Didehydroacanthifolicin"
+D006978,"Hypertension, Renovascular",DB01115,Nifedipine
+D014138,Tracheoesophageal Fistula,DB04216,Quercetin
+D011488,Protein Deficiency,DB00206,Reserpine
+D001037,Aphasia,DB00795,Sulfasalazine
+D007877,Legionnaires' Disease,DB00448,Lansoprazole
+D019970,Cocaine-Related Disorders,DB04173,Fructose
+D018262,"Adenocarcinoma, Clear Cell",DB01593,Zinc
+D008113,Liver Neoplasms,DB01103,Quinacrine
+D007896,Leishmaniasis,DB00573,Fenoprofen
+C566730,UNKNOWN_DISEASE,DB00235,Milrinone
+D001169,"Arthritis, Experimental",DB04468,Afimoxifene
+D009202,Cardiomyopathies,DB00307,Bexarotene
+D000402,Airway Obstruction,DB01577,Metamfetamine
+D010922,Placenta Diseases,DB01041,Thalidomide
+D007625,Kearns-Sayre Syndrome,DB00132,alpha-Linolenic acid
+C536355,UNKNOWN_DISEASE,DB00541,Vincristine
+D016403,"Lymphoma, Large B-Cell, Diffuse",DB00262,Carmustine
+D007239,Infections,DB04315,Guanosine-5'-Diphosphate
+C564133,UNKNOWN_DISEASE,DB04299,Maleic acid
+D003323,Coronary Aneurysm,DB00400,Griseofulvin
+D006530,Hepatorenal Syndrome,DB01345,Potassium cation
+D054198,Precursor Cell Lymphoblastic Leukemia-Lymphoma,DB01628,Etoricoxib
+D011249,"Pregnancy Complications, Cardiovascular",DB00570,Vinblastine
+C535417,UNKNOWN_DISEASE,DB00564,Carbamazepine
+C562839,UNKNOWN_DISEASE,DB03823,Epigallocatechin
+C538064,UNKNOWN_DISEASE,DB01577,Metamfetamine
+C562583,UNKNOWN_DISEASE,DB00951,Isoniazid
+D008288,Malaria,DB00608,Chloroquine
+D017544,"Aortic Aneurysm, Abdominal",DB00431,Lindane
+D055963,"Asthma, Aspirin-Induced",DB00317,Gefitinib
+D007333,Insulin Resistance,DB00957,Norgestimate
+D010198,Pancytopenia,DB02527,Cyclic adenosine monophosphate
+D006980,Hyperthyroidism,DB00811,Ribavirin
+D015769,"Granuloma, Respiratory Tract",DB00668,Epinephrine
+D018239,Seminoma,DB00710,Ibandronate
+D002471,"Cell Transformation, Neoplastic",DB00336,Nitrofural
+D041781,"Jaundice, Obstructive",DB00499,Flutamide
+D020961,Lewy Body Disease,DB00755,Tretinoin
+D002114,Calcinosis,DB00170,Menadione
+D010195,Pancreatitis,DB00709,Lamivudine
+D030361,Papillomavirus Infections,DB00537,Ciprofloxacin
+D012594,"Scleroderma, Localized",DB01181,Ifosfamide
+OMIM:613704,UNKNOWN_DISEASE,DB00313,Valproic acid
+D009374,"Neoplasms, Experimental",DB02657,Glucosamine 6-Phosphate
+D010182,Pancreatic Diseases,DB00993,Azathioprine
+D001749,Urinary Bladder Neoplasms,DB00753,Isoflurane
+D009175,Mycoplasma Infections,DB00776,Oxcarbazepine
+OMIM:245400,UNKNOWN_DISEASE,DB00313,Valproic acid
+D012618,Sea-Blue Histiocyte Syndrome,DB00328,Indomethacin
+D009164,Mycobacterium Infections,DB00523,Alitretinoin
+D006689,Hodgkin Disease,DB00853,Temozolomide
+D001169,"Arthritis, Experimental",DB02656,LY-294002
+D006042,Goiter,DB01275,Hydralazine
+D018365,"Neoplasm, Residual",DB00982,Isotretinoin
+C565532,UNKNOWN_DISEASE,DB00166,Lipoic acid
+D009069,Movement Disorders,DB00483,Gallamine triethiodide
+D005902,"Glaucoma, Open-Angle",DB03518,Mevalonic acid
+D007897,"Leishmaniasis, Mucocutaneous",DB00640,Adenosine
+D003528,"Carcinoma, Adenoid Cystic",DB00572,Atropine
+D001238,Asphyxia Neonatorum,DB00580,Valdecoxib
+C562873,UNKNOWN_DISEASE,DB00995,Auranofin
+D006261,Headache,DB00888,Mechlorethamine
+D010922,Placenta Diseases,DB00939,Meclofenamic acid
+C564369,UNKNOWN_DISEASE,DB01229,Paclitaxel
+D011507,Proteinuria,DB00772,Malathion
+D009845,Oligospermia,DB02746,Phthalic Acid
+D012135,Respiratory Sounds,DB00250,Dapsone
+C565218,UNKNOWN_DISEASE,DB01229,Paclitaxel
+D016108,Epidermolysis Bullosa Dystrophica,DB02709,Resveratrol
+D011565,Psoriasis,DB00570,Vinblastine
+OMIM:613679,UNKNOWN_DISEASE,DB00682,Warfarin
+D015179,Colorectal Neoplasms,DB00833,Cefaclor
+D001930,Brain Injuries,DB00781,Polymyxin B
+D002311,"Cardiomyopathy, Dilated",DB00734,Risperidone
+D009303,Nasopharyngeal Neoplasms,DB00342,Terfenadine
+D001171,"Arthritis, Juvenile",DB03138,Perchlorate
+C565798,UNKNOWN_DISEASE,DB04005,Uridine 5'-triphosphate
+D011125,Adenomatous Polyposis Coli,DB01345,Potassium cation
+D008072,Hyperlipoproteinemia Type I,DB00566,Succimer
+D015179,Colorectal Neoplasms,DB00640,Adenosine
+D014652,Vascular Diseases,DB01919,Pentanal
+D004409,"Dyskinesia, Drug-Induced",DB00360,Sapropterin
+D001249,Asthma,DB02577,Mesoheme
+D002312,"Cardiomyopathy, Hypertrophic",DB04106,Fotemustine
+C565720,UNKNOWN_DISEASE,DB00313,Valproic acid
+D000506,Alopecia Areata,DB01202,Levetiracetam
+C567699,UNKNOWN_DISEASE,DB00134,Methionine
+D056735,Autoimmune Lymphoproliferative Syndrome,DB00127,Spermine
+D065766,Atypical Hemolytic Uremic Syndrome,DB00367,Levonorgestrel
+D000544,Alzheimer Disease,DB00514,Dextromethorphan
+D015325,Pyruvate Dehydrogenase Complex Deficiency Disease,DB00295,Morphine
+D053099,Azotemia,DB00343,Diltiazem
+D006345,"Heart Septal Defects, Ventricular",DB00143,Glutathione
+D005235,"Fatty Liver, Alcoholic",DB01118,Amiodarone
+C536213,UNKNOWN_DISEASE,DB00788,Naproxen
+D010911,Pituitary Neoplasms,DB00988,Dopamine
+D009362,Neoplasm Metastasis,DB03435,Uridine-5'-Diphosphate
+D013345,Subarachnoid Hemorrhage,DB00148,Creatine
+D007008,Hypokalemia,DB01536,Androstenedione
+D002289,"Carcinoma, Non-Small-Cell Lung",DB00650,Leucovorin
+D007898,"Leishmaniasis, Visceral",DB00815,Sodium lauryl sulfate
+D050171,Dyslipidemias,DB00655,Estrone
+D018589,Gastroparesis,DB00855,Aminolevulinic acid
+D012516,Osteosarcoma,DB00411,Carbamoylcholine
+D016889,Endometrial Neoplasms,DB00471,Montelukast
+D009914,Oral Submucous Fibrosis,DB00595,Oxytetracycline
+D015211,Zellweger Syndrome,DB00997,Doxorubicin
+D001714,Bipolar Disorder,DB00148,Creatine
+C565206,UNKNOWN_DISEASE,DB01275,Hydralazine
+D005706,Gallbladder Neoplasms,DB00431,Lindane
+D009133,Muscular Atrophy,DB01182,Propafenone
+D039682,HIV-Associated Lipodystrophy Syndrome,DB00649,Stavudine
+D018879,Ventricular Premature Complexes,DB00612,Bisoprolol
+D009203,Myocardial Infarction,DB00883,Isosorbide dinitrate
+D006975,"Hypertension, Portal",DB00755,Tretinoin
+D019970,Cocaine-Related Disorders,DB01001,Albuterol
+D018281,Cholangiocarcinoma,DB00599,Thiopental
+D014549,Urinary Incontinence,DB01181,Ifosfamide
+D003928,Diabetic Nephropathies,DB00335,Atenolol
+D017599,Neuroectodermal Tumors,DB01174,Phenobarbital
+D014435,Typhoid Fever,DB00675,Tamoxifen
+D003092,Colitis,DB01957,3-Chlorophenol
+D006470,Hemorrhage,DB00860,Prednisolone
+D005334,Fever,DB00118,Ademetionine
+D006962,"Hyperparathyroidism, Secondary",DB01050,Ibuprofen
+D005198,Fanconi Syndrome,DB00091,Cyclosporine
+D008080,Liposarcoma,DB00798,Gentamicin
+D006130,Growth Disorders,DB04258,Seocalcitol
+D006332,Cardiomegaly,DB00564,Carbamazepine
+C567675,UNKNOWN_DISEASE,DB00396,Progesterone
+D011123,Polyploidy,DB02232,"1,2-Dihydroxybenzene"
+D020301,"Vasospasm, Intracranial",DB00136,Calcitriol
+D005141,Eyelid Diseases,DB00428,Streptozocin
+D056660,Hereditary Autoinflammatory Diseases,DB00122,Choline
+D006945,Hyperhidrosis,DB00479,Amikacin
+D012772,"Shock, Septic",DB00501,Cimetidine
+D060050,"Angina, Stable",DB00255,Diethylstilbestrol
+D010051,Ovarian Neoplasms,DB00999,Hydrochlorothiazide
+D003110,Colonic Neoplasms,DB00243,Ranolazine
+D065626,Non-alcoholic Fatty Liver Disease,DB03128,Acetylcholine
+D013964,Thyroid Neoplasms,DB00445,Epirubicin
+D015179,Colorectal Neoplasms,DB00266,Dicoumarol
+D012509,Sarcoma,DB00612,Bisoprolol
+C535575,UNKNOWN_DISEASE,DB00963,Bromfenac
+D012516,Osteosarcoma,DB00320,Dihydroergotamine
+D012640,Seizures,DB00318,Codeine
+D003456,Cryptorchidism,DB00126,Ascorbic acid
+D015518,Rett Syndrome,DB00255,Diethylstilbestrol
+D005313,Fetal Death,DB00741,Hydrocortisone
+D018754,Ventricular Dysfunction,DB03946,"3,4-Dihydroxybenzoic Acid"
+D008569,Memory Disorders,DB01073,Fludarabine
+D006130,Growth Disorders,DB00440,Trimethoprim
+D051474,"Neuralgia, Postherpetic",DB00218,Moxifloxacin
+D000647,Amnesia,DB00907,Cocaine
+D057049,Thrombotic Microangiopathies,DB00746,Deferoxamine
+D009376,"Neoplasms, Hormone-Dependent",DB00945,Acetylsalicylic acid
+D002310,"Cardiomyopathy, Alcoholic",DB00783,Estradiol
+D010243,Paralysis,DB04528,"2,4-Dinitrophenol"
+C565972,UNKNOWN_DISEASE,DB00843,Donepezil
+D056486,Chemical and Drug Induced Liver Injury,DB02210,"Hexane-1,6-Diol"
+D007247,"Infertility, Female",DB01240,Epoprostenol
+D002779,Cholestasis,DB04551,"beta-D-fructofuranose 1,6-bisphosphate"
+D050197,Atherosclerosis,DB02557,Phosphoramidon
+D009202,Cardiomyopathies,DB02365,"1,10-Phenanthroline"
+D056486,Chemical and Drug Induced Liver Injury,DB01399,Salsalate
+C563683,UNKNOWN_DISEASE,DB01041,Thalidomide
+D001791,Blood Platelet Disorders,DB00531,Cyclophosphamide
+C567854,UNKNOWN_DISEASE,DB00277,Theophylline
+D017202,Myocardial Ischemia,DB00570,Vinblastine
+D001523,Mental Disorders,DB00982,Isotretinoin
+D001943,Breast Neoplasms,DB04557,Arachidonic Acid
+C537622,UNKNOWN_DISEASE,DB00997,Doxorubicin
+D015179,Colorectal Neoplasms,DB01097,Leflunomide
+D002819,Chorea,DB00391,Sulpiride
+D003092,Colitis,DB00382,Tacrine
+D049913,ACTH-Secreting Pituitary Adenoma,DB00313,Valproic acid
+D009422,Nervous System Diseases,DB00313,Valproic acid
+D003371,Cough,DB00886,Omapatrilat
+C562839,UNKNOWN_DISEASE,DB02967,N-Ethylmaleimide
+D001169,"Arthritis, Experimental",DB02951,3-Hydroxypyruvic Acid
+C567102,UNKNOWN_DISEASE,DB00412,Rosiglitazone
+C564258,UNKNOWN_DISEASE,DB00122,Choline
+D004681,"Encephalomyelitis, Autoimmune, Experimental",DB00136,Calcitriol
+D001930,Brain Injuries,DB01095,Fluvastatin
+C538445,UNKNOWN_DISEASE,DB01045,Rifampin
+D001528,Behcet Syndrome,DB00863,Ranitidine
+C536096,UNKNOWN_DISEASE,DB00201,Caffeine
+D005909,Glioblastoma,DB00985,Dimenhydrinate
+D012208,Rhabdomyosarcoma,DB00641,Simvastatin
+C535413,UNKNOWN_DISEASE,DB00675,Tamoxifen
+D002114,Calcinosis,DB00443,Betamethasone
+D013832,Thiamine Deficiency,DB00566,Succimer
+OMIM:188890,UNKNOWN_DISEASE,DB01796,Quinolinic Acid
+D015431,Weight Loss,DB00188,Bortezomib
+D006330,"Heart Defects, Congenital",DB00515,Cisplatin
+D001327,Autoimmune Diseases,DB01241,Gemfibrozil
+D017202,Myocardial Ischemia,DB01016,Glyburide
+D005923,"Glomerulosclerosis, Focal Segmental",DB01956,Taurine
+D002561,Cerebrovascular Disorders,DB02587,Colforsin
+D043183,Irritable Bowel Syndrome,DB00764,Mometasone
+C567449,UNKNOWN_DISEASE,DB00755,Tretinoin
+C563614,UNKNOWN_DISEASE,DB01345,Potassium cation
+D006934,Hypercalcemia,DB01759,Kojic acid
+OMIM:608864,UNKNOWN_DISEASE,DB00136,Calcitriol
+C537848,UNKNOWN_DISEASE,DB02709,Resveratrol
+D014581,Urticaria,DB00975,Dipyridamole
+D020961,Lewy Body Disease,DB01120,Gliclazide
+D001930,Brain Injuries,DB01698,Rutin
+D016393,"Lymphoma, B-Cell",DB01262,Decitabine
+D000753,"Anemia, Refractory",DB02375,Myricetin
+D009395,"Nephritis, Interstitial",DB01183,Naloxone
+D007410,Intestinal Diseases,DB04743,Nimesulide
+D019965,Neurocognitive Disorders,DB01392,Yohimbine
+D062025,Organophosphate Poisoning,DB00564,Carbamazepine
+D020734,Parkinsonian Disorders,DB03796,Palmitic Acid
+D006548,"Hernia, Diaphragmatic",DB00290,Bleomycin
+D001195,Asbestosis,DB00151,Cysteine
+D003865,"Depressive Disorder, Major",DB00960,Pindolol
+C567320,UNKNOWN_DISEASE,DB00997,Doxorubicin
+D005141,Eyelid Diseases,DB00964,Apraclonidine
+D000740,Anemia,DB00815,Sodium lauryl sulfate
+D014652,Vascular Diseases,DB03904,Urea
+OMIM:603041,UNKNOWN_DISEASE,DB00544,Fluorouracil
+D003866,Depressive Disorder,DB00815,Sodium lauryl sulfate
+D065626,Non-alcoholic Fatty Liver Disease,DB01136,Carvedilol
+D008114,"Liver Neoplasms, Experimental",DB03758,Radicicol
+D013921,Thrombocytopenia,DB02806,2-Methoxyethanol
+D007896,Leishmaniasis,DB00554,Piroxicam
+D008106,"Liver Cirrhosis, Experimental",DB00281,Lidocaine
+OMIM:613399,UNKNOWN_DISEASE,DB01174,Phenobarbital
+D003924,"Diabetes Mellitus, Type 2",DB00268,Ropinirole
+D000312,"Adrenal Hyperplasia, Congenital",DB00290,Bleomycin
+C535860,UNKNOWN_DISEASE,DB00255,Diethylstilbestrol
+D008052,"Lipid Metabolism, Inborn Errors",DB00316,Acetaminophen
+D020244,"Infarction, Middle Cerebral Artery",DB01151,Desipramine
+D015452,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma,DB00227,Lovastatin
+D011085,Polycystic Ovary Syndrome,DB00275,Olmesartan
+D006333,Heart Failure,DB02691,Glycocholic acid
+D017380,"Hypertrophy, Right Ventricular",DB00695,Furosemide
+D054429,"Leukemia, Myelomonocytic, Juvenile",DB00481,Raloxifene
+D020138,Hyperhomocysteinemia,DB00710,Ibandronate
+D003643,Death,DB00313,Valproic acid
+D004927,Escherichia coli Infections,DB01410,Ciclesonide
+D013226,Status Epilepticus,DB02300,Calcipotriol
+D008104,"Liver Cirrhosis, Alcoholic",DB00254,Doxycycline
+D015451,"Leukemia, Lymphocytic, Chronic, B-Cell",DB00712,Flurbiprofen
+D007642,Keratosis,DB01005,Hydroxyurea
+C537975,UNKNOWN_DISEASE,DB00977,Ethinylestradiol
+D008104,"Liver Cirrhosis, Alcoholic",DB02424,Geldanamycin
+D001607,Berylliosis,DB00966,Telmisartan
+C564616,UNKNOWN_DISEASE,DB00325,Nitroprusside
+D007238,Infarction,DB00407,Ardeparin
+D010490,Pericardial Effusion,DB00678,Losartan
+C535935,UNKNOWN_DISEASE,DB01167,Itraconazole
+D012164,Retinal Diseases,DB00675,Tamoxifen
+D010554,Personality Disorders,DB01174,Phenobarbital
+D007562,Creutzfeldt-Jakob Syndrome,DB00338,Omeprazole
+D006417,Hematuria,DB01030,Topotecan
+D000230,Adenocarcinoma,DB02901,Stanolone
+D020529,"Multiple Sclerosis, Relapsing-Remitting",DB00448,Lansoprazole
+D017116,Low Back Pain,DB00727,Nitroglycerin
+D007235,"Infant, Premature, Diseases",DB01370,Aluminium
+C538141,UNKNOWN_DISEASE,DB00313,Valproic acid
+D003924,"Diabetes Mellitus, Type 2",DB02502,8-hydroxy-2'-deoxyguanosine
+C536832,UNKNOWN_DISEASE,DB00898,Ethanol
+D014552,Urinary Tract Infections,DB02520,Ditiocarb
+D007035,Hypothermia,DB01183,Naloxone
+D059352,Musculoskeletal Pain,DB00721,Procaine
+D012140,Respiratory Tract Diseases,DB01085,Pilocarpine
+D016893,Carotid Stenosis,DB01023,Felodipine
+D014594,Uterine Neoplasms,DB00481,Raloxifene
+D006406,Hematoma,DB00945,Acetylsalicylic acid
+D007724,Vulvar Lichen Sclerosus,DB01221,Ketamine
+D005317,Fetal Growth Retardation,DB00193,Tramadol
+D010146,Pain,DB00896,Rimexolone
+D010698,Phobic Disorders,DB00818,Propofol
+D015433,"Glomerulonephritis, Membranous",DB00871,Terbutaline
+D013117,Spinal Cord Compression,DB00796,Candesartan cilexetil
+D002761,Cholangitis,DB00122,Choline
+D012772,"Shock, Septic",DB00848,Levamisole
+D001471,Barrett Esophagus,DB01083,Orlistat
+D017086,beta-Thalassemia,DB02656,LY-294002
+C565733,UNKNOWN_DISEASE,DB01216,Finasteride
+D003921,"Diabetes Mellitus, Experimental",DB01118,Amiodarone
+C535933,UNKNOWN_DISEASE,DB00973,Ezetimibe
+D008661,"Metabolism, Inborn Errors",DB01356,Lithium cation
+D013927,Thrombosis,DB00333,Methadone
+D009069,Movement Disorders,DB01221,Ketamine
+D064420,Drug-Related Side Effects and Adverse Reactions,DB00755,Tretinoin
+D016883,Diabetic Ketoacidosis,DB00363,Clozapine
+D064420,Drug-Related Side Effects and Adverse Reactions,DB00834,Mifepristone
+D016135,Spinal Dysraphism,DB00566,Succimer
+D009298,Nasal Polyps,DB03568,Butyric Acid
+D065766,Atypical Hemolytic Uremic Syndrome,DB04468,Afimoxifene
+D019693,"Hepatitis, Autoimmune",DB01852,Kaempherol
+D000799,Angioedema,DB00772,Malathion
+D000163,Acquired Immunodeficiency Syndrome,DB00592,Piperazine
+D009220,Myositis,DB00641,Simvastatin
+D017202,Myocardial Ischemia,DB00279,Liothyronine
+D018262,"Adenocarcinoma, Clear Cell",DB04572,Thiotepa
+C562785,UNKNOWN_DISEASE,DB00136,Calcitriol
+C535396,UNKNOWN_DISEASE,DB00675,Tamoxifen
+D009404,Nephrotic Syndrome,DB01370,Aluminium
+D003929,Diabetic Neuropathies,DB01595,Nitrazepam
+D002545,Brain Ischemia,DB01080,Vigabatrin
+D010212,Papilloma,DB04540,Cholesterol
+D016171,Torsades de Pointes,DB01222,Budesonide
+D019080,Cafe-au-Lait Spots,DB00624,Testosterone
+D018357,Respiratory Syncytial Virus Infections,DB00584,Enalapril
+D003092,Colitis,DB00388,Phenylephrine
+D005236,Favism,DB00755,Tretinoin
+D012983,Soft Tissue Neoplasms,DB01016,Glyburide
+OMIM:612319,UNKNOWN_DISEASE,DB00122,Choline
+D006349,Heart Valve Diseases,DB04786,Suramin
+D007938,Leukemia,DB00281,Lidocaine
+D001145,"Arrhythmias, Cardiac",DB00925,Phenoxybenzamine
+D007414,Intestinal Neoplasms,DB00586,Diclofenac
+C536091,UNKNOWN_DISEASE,DB00550,Propylthiouracil
+D011658,Pulmonary Fibrosis,DB01677,Fumaric acid
+C567215,UNKNOWN_DISEASE,DB00396,Progesterone
+D004719,Endomyocardial Fibrosis,DB00247,Methysergide
+D013584,"Sarcoma, Synovial",DB00773,Etoposide
+D010922,Placenta Diseases,DB01677,Fumaric acid
+D015818,"Eye Infections, Bacterial",DB02998,Metribolone
+D000326,Adrenoleukodystrophy,DB00818,Propofol
+D006501,Hepatic Encephalopathy,DB01242,Clomipramine
+D000310,Adrenal Gland Neoplasms,DB01030,Topotecan
+D002583,Uterine Cervical Neoplasms,DB00136,Calcitriol
+D050171,Dyslipidemias,DB00143,Glutathione
+D005355,Fibrosis,DB00526,Oxaliplatin
+D010538,Peritonitis,DB00640,Adenosine
+D053713,Azoospermia,DB00917,Dinoprostone
+D006349,Heart Valve Diseases,DB00709,Lamivudine
+D008104,"Liver Cirrhosis, Alcoholic",DB00744,Zileuton
+C565293,UNKNOWN_DISEASE,DB03783,Phenacetin
+D003928,Diabetic Nephropathies,DB00583,Levocarnitine
+D006394,Hemangiosarcoma,DB00761,Potassium chloride
+D013262,Stevens-Johnson Syndrome,DB00134,Methionine
+D017086,beta-Thalassemia,DB00544,Fluorouracil
+OMIM:165800,UNKNOWN_DISEASE,DB01015,Sulfamethoxazole
+D009447,Neuroblastoma,DB02745,Uridine
+C566882,UNKNOWN_DISEASE,DB00636,Clofibrate
+D017285,Polymyositis,DB00566,Succimer
+C537043,UNKNOWN_DISEASE,DB00477,Chlorpromazine
+D020961,Lewy Body Disease,DB00917,Dinoprostone
+D013921,Thrombocytopenia,DB00019,Pegfilgrastim
+D049970,Graves Ophthalmopathy,DB01104,Sertraline
+D005199,Fanconi Anemia,DB00400,Griseofulvin
+D003925,Diabetic Angiopathies,DB00331,Metformin
+D002056,Burns,DB00151,Cysteine
+D001172,"Arthritis, Rheumatoid",DB00184,Nicotine
+D002543,Cerebral Hemorrhage,DB00530,Erlotinib
+D020734,Parkinsonian Disorders,DB00494,Entacapone
+C567102,UNKNOWN_DISEASE,DB00526,Oxaliplatin
+D002277,Carcinoma,DB01083,Orlistat
+D005532,"Foot Deformities, Congenital",DB00396,Progesterone
+D010998,Pleurisy,DB00277,Theophylline
+D002100,Cachexia,DB00851,Dacarbazine
+D008223,Lymphoma,DB01137,Levofloxacin
+C566398,UNKNOWN_DISEASE,DB00143,Glutathione
+D011656,Pulmonary Emphysema,DB00861,Diflunisal
+D013705,Temporomandibular Joint Disorders,DB01064,Isoprenaline
+D017246,"Ophthalmoplegia, Chronic Progressive External",DB00783,Estradiol
+C564392,UNKNOWN_DISEASE,DB00755,Tretinoin
+D016638,Critical Illness,DB00367,Levonorgestrel
+D018262,"Adenocarcinoma, Clear Cell",DB00831,Trifluoperazine
+OMIM:194470,UNKNOWN_DISEASE,DB00539,Toremifene
+D006501,Hepatic Encephalopathy,DB00829,Diazepam
+D000137,Acid-Base Imbalance,DB00779,Nalidixic acid
+D000756,"Anemia, Sideroblastic",DB01115,Nifedipine
+D021081,Chronobiology Disorders,DB00421,Spironolactone
+D015427,Reperfusion Injury,DB00104,Octreotide
+D002658,Developmental Disabilities,DB00290,Bleomycin
+C567060,UNKNOWN_DISEASE,DB01593,Zinc
+D008545,Melanoma,DB00583,Levocarnitine
+D020138,Hyperhomocysteinemia,DB00661,Verapamil
+D006333,Heart Failure,DB00331,Metformin
+D055113,Chronic Periodontitis,DB00544,Fluorouracil
+D015831,Osteochondroma,DB00441,Gemcitabine
+D013964,Thyroid Neoplasms,DB02262,Orotic acid
+D008107,Liver Diseases,DB00927,Famotidine
+D002311,"Cardiomyopathy, Dilated",DB02533,UNKNOWN_DRUG
+D006980,Hyperthyroidism,DB00515,Cisplatin
